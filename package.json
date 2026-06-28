@@ -21,6 +21,6 @@
   },
   "homepage": "https://github.com/ak239/evergreen-cli#readme",
   "dependencies": {
-    "which-pm": "^1.1.0"
+    "which-pm": "^4.0.0"
   }
 }
